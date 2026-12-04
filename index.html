@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>美樂蒂學測英文作文訓練教室｜Two Pictures, One Opinion</title>
+<style>
+:root{--orange:#f47b28;--orange2:#ffab59;--peach:#fff0e2;--cream:#fffaf4;--pink:#ffe3e7;--ink:#3d2b24;--muted:#806e64;--line:#f0d9c7;--green:#2f865d;--red:#b94d3a;--shadow:0 12px 34px #87451a12}
+*{box-sizing:border-box}body{margin:0;background:linear-gradient(140deg,#fff5e9 0%,#fffaf7 48%,#fff0e5 100%);font-family:ui-rounded,"Noto Sans TC","Microsoft JhengHei",system-ui,sans-serif;color:var(--ink)}
+header{background:linear-gradient(115deg,#f47721,#ff9e4d);color:#fff;padding:18px max(18px,calc((100% - 1180px)/2));box-shadow:0 7px 25px #9d4c1d22}
+.head{display:flex;align-items:center;gap:13px}.mascot{width:56px;height:56px;border-radius:19px;background:#fff8f2;color:var(--orange);display:grid;place-items:center;font-size:31px;box-shadow:0 4px 12px #9a451c33;flex:none}.head h1{font-size:clamp(20px,3vw,29px);margin:0;letter-spacing:.02em}.head p{margin:4px 0 0;font-size:13px;opacity:.95}
+.shell{max-width:1180px;margin:22px auto;padding:0 17px 44px;display:grid;grid-template-columns:245px minmax(0,1fr);gap:18px}
+.sidebar{align-self:start;position:sticky;top:14px;background:#fff;border:1px solid var(--line);border-radius:21px;padding:14px;box-shadow:var(--shadow)}
+.side-title{font-size:12px;font-weight:900;color:var(--muted);letter-spacing:.12em;padding:6px 9px 11px}
+.nav{display:flex;flex-direction:column;gap:5px}.nav button{background:transparent;color:var(--ink);text-align:left;border-radius:12px;padding:10px 11px;font-weight:750;font-size:14px;border:1px solid transparent;cursor:pointer}.nav button:hover{background:#fff5ed}.nav button.active{background:var(--peach);border-color:#ffd4b4;color:#a64d0d}.nav small{display:block;color:#9b8170;font-weight:500;font-size:11px;margin-top:2px}
+.progressbox{margin-top:14px;padding:12px;background:#fff8f2;border-radius:14px}.progressline{height:8px;background:#f4e2d4;border-radius:20px;overflow:hidden;margin:8px 0}.progressline i{display:block;height:100%;background:linear-gradient(90deg,var(--orange),var(--orange2));width:0}
+main{min-width:0}.hero{border-radius:23px;padding:24px;background:linear-gradient(120deg,#fff 0%,#fff3e8 100%);border:1px solid var(--line);box-shadow:var(--shadow);margin-bottom:16px;position:relative;overflow:hidden}.hero:after{content:"🐰";position:absolute;right:24px;bottom:3px;font-size:76px;opacity:.12}.eyebrow{display:inline-block;background:#ffead8;color:#a94d0c;padding:6px 10px;border-radius:999px;font-size:11px;font-weight:900;letter-spacing:.1em}.hero h2{font-size:clamp(23px,3vw,34px);margin:12px 0 6px}.hero p{margin:0;color:var(--muted);line-height:1.7;max-width:720px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:var(--shadow);margin-bottom:15px}.card h3{margin:0 0 9px;font-size:19px}.muted{color:var(--muted);font-size:14px;line-height:1.7}.pill{display:inline-flex;padding:5px 9px;border-radius:999px;background:#fff0e2;color:#a94d0c;font-size:11px;font-weight:850}.pill.green{background:#e9f7ef;color:#24724e}.pill.warn{background:#fff5d9;color:#93610c}
+.grid2{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px}.tile{padding:15px;border-radius:16px;background:#fff9f3;border:1px solid #f6e4d5}.tile h4{margin:0 0 6px}.btn{border:0;border-radius:12px;padding:11px 16px;font:inherit;font-weight:850;cursor:pointer;transition:.15s}.btn:hover{transform:translateY(-1px)}.primary{background:var(--orange);color:white;box-shadow:0 5px 14px #f4772130}.soft{background:#fff0e2;color:#9c490c;border:1px solid #ffd8ba}.dark{background:var(--ink);color:white}.btnrow{display:flex;gap:9px;flex-wrap:wrap;margin-top:15px}
+label{display:block;font-size:13px;font-weight:850;margin:12px 0 6px}input,textarea,select{width:100%;border:1px solid #ead8c9;border-radius:12px;padding:11px 12px;font:inherit;color:var(--ink);background:#fffdfb}textarea{min-height:145px;resize:vertical;line-height:1.75}input:focus,textarea:focus,select:focus{outline:3px solid #f477211c;border-color:var(--orange)}
+.question{padding:15px;border:1px solid var(--line);border-radius:15px;margin:12px 0;background:#fffdfa}.choice{display:block;padding:10px 12px;border:1px solid #f0dfd1;border-radius:11px;margin:7px 0;cursor:pointer}.choice:hover{background:#fff5ed}.choice input{width:auto;margin-right:7px}.feedback{margin-top:10px;padding:11px;border-radius:12px;background:#fff5e9;color:#82501f;font-size:13px;line-height:1.6}.good{background:#eaf7ef;color:#246b49}.bad{background:#fff0ed;color:#9d3d30}
+.wordbank{display:flex;gap:8px;flex-wrap:wrap}.word{padding:8px 11px;background:#fff0e2;border:1px solid #ffd6b7;border-radius:10px;font-size:13px;font-weight:800;cursor:pointer}.word.selected{background:#f47721;color:#fff}
+.matchrow{display:grid;grid-template-columns:1fr 1fr;gap:9px;align-items:center;margin:8px 0}.matchrow select{padding:9px}
+.sortlist{display:flex;flex-direction:column;gap:8px}.sortitem{padding:11px;border:1px solid var(--line);border-radius:12px;background:#fff8f2;display:flex;justify-content:space-between;align-items:center;gap:10px}.sortitem button{padding:5px 9px;background:#ffead8;color:#98470d;border-radius:8px}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{text-align:left;padding:10px;border-bottom:1px solid var(--line);vertical-align:top}th{background:#fff7f0;color:var(--muted)}.kpi{background:#fff8f2;border:1px solid var(--line);border-radius:15px;padding:14px}.kpi span{font-size:12px;color:var(--muted)}.kpi strong{display:block;font-size:27px;color:var(--orange);margin-top:3px}
+.bar{height:8px;border-radius:20px;background:#f3e4d8;overflow:hidden;margin-top:7px}.bar i{display:block;height:100%;background:linear-gradient(90deg,var(--orange),var(--orange2))}
+.notice{padding:12px 14px;border:1px solid #f4d3a9;background:#fff8e9;color:#7e531c;border-radius:13px;font-size:13px;line-height:1.65}.hidden{display:none!important}.footer{text-align:center;color:#a28e80;font-size:12px;padding:20px}
+@media(max-width:850px){.shell{grid-template-columns:1fr}.sidebar{position:static}.nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr))}.nav button{font-size:12px}.nav small{font-size:10px}}
+@media(max-width:580px){.grid2,.grid3{grid-template-columns:1fr}.card{padding:15px}.hero{padding:19px}.hero:after{font-size:48px;right:14px}.head .mascot{width:46px;height:46px}}
+</style>
+</head>
+<body>
+<header><div class="head"><div class="mascot" aria-label="兔子吉祥物">🐰</div><div><h1>美樂蒂學測英文作文訓練教室</h1><p>Two Pictures, One Opinion.｜雙圖比較 × 邏輯分析 × 個人觀點</p></div></div></header>
+<div class="shell">
+<aside class="sidebar">
+<div class="side-title">LEARNING JOURNEY</div>
+<nav class="nav" id="nav">
+<button class="active" data-page="home">🏠 課程導覽<small>Learning map</small></button>
+<button data-page="past">📚 歷屆試題觀察<small>Understand the prompt</small></button>
+<button data-page="pictures">🖼️ 雙圖觀察分析<small>Compare the pictures</small></button>
+<button data-page="sentences">🧩 比較句型訓練<small>Useful expressions</small></button>
+<button data-page="model">📖 範文拆解<small>Read like a writer</small></button>
+<button data-page="challenge">🎯 互動挑戰<small>Practice & check</small></button>
+<button data-page="opinion">💡 觀點發展<small>Build your opinion</small></button>
+<button data-page="writing">✍️ 模擬寫作<small>Write your essay</small></button>
+<button data-page="examiner">🍊 AI 批改示範<small>Essay examiner demo</small></button>
+<button data-page="teacher">📊 教師練習數據<small>Teacher dashboard</small></button>
+</nav>
+<div class="progressbox"><strong style="font-size:13px">我的學習進度</strong><div class="progressline"><i id="progressFill"></i></div><div class="muted"><span id="progressText">0 / 8 個關卡完成</span></div></div>
+</aside>
+<main>
+<section id="home" class="page">
+<div class="hero"><span class="eyebrow">SENIOR HIGH SCHOOL · ENGLISH WRITING</span><h2>Two Pictures, One Opinion.</h2><p>從看懂題目、觀察圖片、整理比較，到寫出有邏輯的英文作文。一步一步完成你的學測寫作任務！</p><div class="btnrow"><button class="btn primary" onclick="go('past')">開始第一關 →</button><button class="btn soft" onclick="go('writing')">直接進入寫作</button></div></div>
+<div class="grid3"><div class="kpi"><span>課程關卡</span><strong>8</strong></div><div class="kpi"><span>練習形式</span><strong>6+</strong></div><div class="kpi"><span>建議作文長度</span><strong>120+</strong></div></div>
+<div class="card"><h3>🎀 本堂課學習任務</h3><div class="grid2"><div class="tile"><h4>01｜看懂題目</h4><p class="muted">辨識雙圖比較題的任務要求。</p></div><div class="tile"><h4>02｜觀察差異</h4><p class="muted">從人物、場景、活動與感受找出線索。</p></div><div class="tile"><h4>03｜組織語言</h4><p class="muted">運用比較句、轉折句與因果句。</p></div><div class="tile"><h4>04｜提出觀點</h4><p class="muted">表達立場，並以理由和例子支持。</p></div></div></div>
+<div class="notice">教師提示：本網站的「歷屆試題觀察」提供題型閱讀與分析練習版位。若要展示正式歷屆試題，請由教師放入經核對的大考中心原題與來源，不將自編練習誤標為正式考題。</div>
+</section>
+
+<section id="past" class="page hidden">
+<div class="hero"><span class="eyebrow">LEVEL 01 · PROMPT READING</span><h2>先讀懂題目，再開始寫作</h2><p>雙圖比較題不只是描述圖片，還要比較差異並提出自己的看法。</p></div>
+<div class="card"><span class="pill">題型拆解練習｜非正式歷屆原題</span><h3 style="margin-top:10px">請閱讀任務要求</h3><p class="muted">The two pictures show two different ways of learning. Compare the pictures and explain which way you prefer. Give reasons and examples to support your opinion.</p>
+<div class="question"><strong>Q1. 這道題目要求你完成哪些任務？</strong><label class="choice"><input type="checkbox" name="task" value="describe"> 描述兩張圖片</label><label class="choice"><input type="checkbox" name="task" value="compare"> 比較兩種學習方式</label><label class="choice"><input type="checkbox" name="task" value="opinion"> 提出自己的偏好與理由</label><label class="choice"><input type="checkbox" name="task" value="example"> 提供例子支持觀點</label><button class="btn primary" onclick="checkTask()">檢查答案</button><div id="taskFeedback"></div></div>
+<div class="question"><strong>Q2. 只寫「我喜歡線上學習」就完整回答題目了嗎？</strong><label class="choice"><input type="radio" name="complete" value="yes"> 是，已經表達立場</label><label class="choice"><input type="radio" name="complete" value="no"> 否，還需要比較、理由及支持細節</label><button class="btn soft" onclick="checkRadio('complete','no','completeFeedback','題目還要求比較兩圖，並以理由和例子說明你的選擇。')">送出</button><div id="completeFeedback"></div></div></div>
+</section>
+
+<section id="pictures" class="page hidden">
+<div class="hero"><span class="eyebrow">LEVEL 02 · VISUAL ANALYSIS</span><h2>觀察兩張圖片：找出相同與不同</h2><p>先客觀描述，再進行比較。避免一開始就急著下結論。</p></div>
+<div class="grid2"><div class="card"><div class="tile"><div style="font-size:44px">💻</div><span class="pill">PICTURE A</span><h3>Online Learning</h3><p class="muted">A teenage boy is studying at home in front of a laptop and attending an online class.</p></div></div><div class="card"><div class="tile"><div style="font-size:44px">🏫</div><span class="pill">PICTURE B</span><h3>Classroom Learning</h3><p class="muted">A teacher is teaching a group of students in a traditional classroom.</p></div></div></div>
+<div class="card"><h3>互動一：把觀察線索分類</h3><p class="muted">選擇每個線索較符合哪一張圖片。</p><div id="classify"></div><button class="btn primary" onclick="checkClassify()">檢查分類</button><div id="classifyFeedback"></div></div>
+<div class="card"><h3>互動二：寫出一個關鍵差異</h3><label for="difference">Complete the sentence</label><textarea id="difference" style="min-height:85px" placeholder="While Picture A shows..., Picture B..."></textarea><button class="btn soft" onclick="saveShort('difference','雙圖差異句')">儲存我的觀察</button><div id="differenceFeedback"></div></div>
+</section>
+
+<section id="sentences" class="page hidden">
+<div class="hero"><span class="eyebrow">LEVEL 03 · SENTENCE BUILDER</span><h2>讓比較更清楚，讓句子更有層次</h2><p>熟悉描述、對比、讓步與因果句型，讓文章不只是簡單句的堆疊。</p></div>
+<div class="card"><h3>常用比較句型庫</h3><div class="grid2"><div class="tile"><strong>相較之下</strong><p>In contrast, ...</p><p>By comparison, ...</p></div><div class="tile"><strong>兩者皆有</strong><p>Both pictures show ...</p><p>Both approaches allow students to ...</p></div><div class="tile"><strong>雖然……但是……</strong><p>Although ..., ...</p><p>Despite the fact that ..., ...</p></div><div class="tile"><strong>原因與結果</strong><p>One reason is that ...</p><p>Therefore, ...</p></div></div></div>
+<div class="card"><h3>互動：選出最適合的連接詞</h3><div class="question"><p>Picture A shows online learning. <select id="connector"><option value="">請選擇</option><option value="In contrast">In contrast</option><option value="For example">For example</option><option value="As a result">As a result</option></select>, Picture B presents a face-to-face classroom.</p><button class="btn primary" onclick="checkSelect('connector','In contrast','connectorFeedback','兩句呈現不同的學習場景，因此使用 In contrast 最清楚。')">檢查</button><div id="connectorFeedback"></div></div>
+<div class="question"><strong>句型升級：將兩句合併</strong><p class="muted">Online classes are convenient. They offer fewer chances for face-to-face interaction.</p><textarea id="combine" placeholder="Although online classes..., ..."></textarea><button class="btn soft" onclick="saveShort('combine','句型合併練習')">儲存句子</button><div id="combineFeedback"></div></div></div>
+</section>
+
+<section id="model" class="page hidden">
+<div class="hero"><span class="eyebrow">LEVEL 04 · MODEL ESSAY</span><h2>閱讀範文，拆解寫作策略</h2><p>先看整體架構，再觀察每段如何完成任務。</p></div>
+<div class="card"><span class="pill warn">原創示範範文｜非歷屆考題範文</span><h3 style="margin-top:10px">Online Learning vs. Classroom Learning</h3>
+<p> The two pictures illustrate two contrasting approaches to learning. In Picture A, a teenage boy is sitting alone at home in front of his laptop, taking an online class through a screen. Conversely, Picture B depicts a traditional classroom setting where a teacher is instructing a group of students face-to-face, creating a lively learning atmosphere.</p>
+<p> Personally, I prefer classroom learning because I have the opportunity to interact directly with my classmates and clear up my confusion as soon as possible. For example, during group discussions in class, I can clarify my opinions and organize information efficiently, whereas online learning often limits real-time communication. Therefore, despite the convenience of digital courses, I believe learning in a physical classroom is a much more effective and engaging way for students to absorb knowledge.</p>
+<div class="grid2"><div class="tile"><h4>Paragraph 1｜圖片描述與比較</h4><p class="muted">介紹兩圖情境，使用 contrasting、Conversely 點出差異。</p></div><div class="tile"><h4>Paragraph 2｜個人觀點與支持</h4><p class="muted">清楚表達偏好，以互動和即時溝通作為理由，再補充例子。</p></div></div></div>
+<div class="card"><h3>範文理解測驗</h3><div class="question"><strong>作者偏好哪一種學習方式？</strong><label class="choice"><input type="radio" name="model" value="online"> Online learning</label><label class="choice"><input type="radio" name="model" value="classroom"> Classroom learning</label><button class="btn primary" onclick="checkRadio('model','classroom','modelFeedback','作者提到直接與同學互動、即時釐清疑問，因此偏好實體教室學習。')">檢查答案</button><div id="modelFeedback"></div></div></div>
+</section>
+
+<section id="challenge" class="page hidden">
+<div class="hero"><span class="eyebrow">LEVEL 05 · PRACTICE ARENA</span><h2>互動挑戰：讓寫作技巧變成自己的能力</h2><p>完成選擇、配對與段落排序，檢查你是否掌握文章邏輯。</p></div>
+<div class="card"><h3>挑戰 A｜詞彙選擇</h3><div class="question"><p>Students can receive ______ feedback from teachers in a face-to-face classroom.</p><select id="vocab"><option value="">選擇答案</option><option value="immediate">immediate</option><option value="distant">distant</option><option value="careless">careless</option></select><button class="btn primary" onclick="checkSelect('vocab','immediate','vocabFeedback','immediate feedback 指即時回饋，符合實體課堂的情境。')">檢查</button><div id="vocabFeedback"></div></div></div>
+<div class="card"><h3>挑戰 B｜句子功能配對</h3><p class="muted">為每個句子選擇最符合的功能。</p><div id="matching"></div><button class="btn primary" onclick="checkMatching()">檢查配對</button><div id="matchingFeedback"></div></div>
+<div class="card"><h3>挑戰 C｜段落邏輯排序</h3><p class="muted">使用上移／下移按鈕，排出「描述圖片 → 提出觀點 → 理由與例子 → 結論」的合理順序。</p><div class="sortlist" id="sortlist"></div><button class="btn primary" onclick="checkSort()">檢查順序</button><div id="sortFeedback"></div></div>
+</section>
+
+<section id="opinion" class="page hidden">
+<div class="hero"><span class="eyebrow">LEVEL 06 · DEVELOP YOUR OPINION</span><h2>從「我覺得」到「有說服力的觀點」</h2><p>用立場、理由、例子與結果，讓讀者理解你為什麼這樣選擇。</p></div>
+<div class="card"><h3>觀點發展四步驟</h3><div class="grid2"><div class="tile"><strong>1. Claim｜立場</strong><p class="muted">I prefer classroom learning.</p></div><div class="tile"><strong>2. Reason｜理由</strong><p class="muted">It allows students to interact directly.</p></div><div class="tile"><strong>3. Example｜例子</strong><p class="muted">For example, students can discuss ideas in groups.</p></div><div class="tile"><strong>4. Result｜結果</strong><p class="muted">As a result, they can understand difficult concepts more easily.</p></div></div></div>
+<div class="card"><h3>建立你的觀點草稿</h3><label>My opinion</label><input id="claim" placeholder="I prefer..."><label>Reason</label><input id="reason" placeholder="One reason is that..."><label>Example</label><input id="example" placeholder="For example,..."><label>Result / explanation</label><input id="result" placeholder="Therefore,..."><button class="btn primary" onclick="buildOpinion()">組合我的觀點</button><div id="opinionOutput" class="feedback hidden"></div></div>
+</section>
+
+<section id="writing" class="page hidden">
+<div class="hero"><span class="eyebrow">LEVEL 07 · YOUR TURN TO WRITE</span><h2>模擬寫作：Two Pictures, One Opinion</h2><p>請完成雙圖比較與個人觀點寫作。建議至少 120 字，並檢查是否有比較、立場、理由與例子。</p></div>
+<div class="card"><div class="notice">寫作任務：The two pictures show different ways of learning. Compare the two pictures and explain which way you prefer. Support your opinion with reasons and examples.</div>
+<div class="grid2"><div><label>學生代號（選填）</label><input id="writerId" placeholder="例如 S01"></div><div><label>班級代碼（選填）</label><input id="writerClass" placeholder="例如 305"></div></div>
+<label for="essayDraft">Write your essay here</label><textarea id="essayDraft" style="min-height:280px" placeholder="The two pictures illustrate..."></textarea><div class="muted">字數：<strong id="essayWords">0</strong> words</div>
+<div class="btnrow"><button class="btn primary" onclick="submitEssay()">提交作文並查看回饋 →</button><button class="btn soft" onclick="document.getElementById('essayDraft').value='';updateWords()">清空</button></div><div id="writingFeedback"></div></div>
+</section>
+
+<section id="examiner" class="page hidden">
+<div class="hero"><span class="eyebrow">LEVEL 08 · ESSAY EXAMINER</span><h2>美樂蒂 AI 作文批改室</h2><p>查看逐句修正示範、進階句型及 20 分制模擬評量，接著自己修改並重新提交。</p></div>
+<div id="examinerEmpty" class="card"><p class="muted">請先到「模擬寫作」提交作文，這裡就會出現批改示範報告。</p><button class="btn primary" onclick="go('writing')">前往寫作 →</button></div>
+<div id="examinerReport" class="hidden"></div>
+</section>
+
+<section id="teacher" class="page hidden">
+<div class="hero"><span class="eyebrow">TEACHER VIEW</span><h2>班級學習數據</h2><p>查看學生完成關卡、作文提交及修訂情形。此試用版預設儲存在目前瀏覽器；跨裝置彙整需設定 Google Sheets。</p></div>
+<div class="card"><div class="grid3" id="teacherKpis"></div><h3 style="margin-top:20px">關卡完成概況</h3><div id="lessonStats"></div><h3 style="margin-top:20px">作文提交紀錄</h3><div id="teacherRecords"></div><div class="btnrow"><button class="btn soft" onclick="exportData()">匯出 CSV</button><button class="btn soft" onclick="refreshTeacher()">重新整理</button><button class="btn dark" onclick="go('settings')">Google Sheets 設定</button></div></div>
+</section>
+
+<section id="settings" class="page hidden">
+<div class="hero"><span class="eyebrow">CLASS DATA SETTINGS</span><h2>教師資料同步設定</h2><p>將課堂進度與作文提交紀錄同步到教師的 Google 試算表。</p></div>
+<div class="card"><label>Google Apps Script Web App URL</label><input id="sheetUrl" placeholder="https://script.google.com/macros/s/.../exec"><div class="btnrow"><button class="btn primary" onclick="saveSheetUrl()">儲存設定</button><button class="btn soft" onclick="testSheet()">測試連線</button></div><p id="sheetStatus" class="muted">尚未設定雲端資料表。資料目前只存在此瀏覽器。</p><div class="notice">隱私提醒：學生請使用代號，不要輸入身分證字號、私人電話或其他不必要個資。正式全班使用前，教師應設定 Google 帳號存取權限。</div></div>
+</section>
+<div class="footer">美樂蒂學測英文作文訓練教室 · Two Pictures, One Opinion · Orange Edition</div>
+</main>
+</div>
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const KEY='melodyClassroomDataV1',URLKEY='melodySheetsUrl';
+let activeEssay=null;
+const lessonIds=['past','pictures','sentences','model','challenge','opinion','writing','examiner'];
+function db(){try{return JSON.parse(localStorage.getItem(KEY)||'{"done":[],"attempts":[],"notes":[]}')}catch(e){return {done:[],attempts:[],notes:[]}}}
+function save(d){localStorage.setItem(KEY,JSON.stringify(d));updateProgress()}
+function go(id){$$('.page').forEach(p=>p.classList.toggle('hidden',p.id!==id));$$('#nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));if(id==='teacher')refreshTeacher();if(id==='examiner')renderExaminer();if(id==='settings'){const u=localStorage.getItem(URLKEY)||'';$('#sheetUrl').value=u;}}
+$$('#nav button').forEach(b=>b.onclick=()=>go(b.dataset.page));
+function markDone(id){const d=db();if(!d.done.includes(id))d.done.push(id);save(d)}
+function updateProgress(){const d=db(),n=d.done.length;$('#progressFill').style.width=(n/8*100)+'%';$('#progressText').textContent=n+' / 8 個關卡完成'}
+function words(t){return (t.trim().match(/[A-Za-z0-9’'-]+/g)||[]).length}
+function fb(id,msg,good=true){const el=$('#'+id);el.className='feedback '+(good?'good':'bad');el.textContent=msg}
+function checkTask(){const vals=$$('input[name="task"]:checked').map(x=>x.value),right=['describe','compare','opinion','example'];const ok=right.every(x=>vals.includes(x))&&vals.length===4;fb('taskFeedback',ok?'完全正確！雙圖比較題要描述、比較、表達觀點，並提供理由或例子。':'再想一想：題目不只要描述圖片，也要求比較、個人偏好及支持細節。',ok);if(ok)markDone('past')}
+function checkRadio(name,val,out,msg){const x=$(`input[name="${name}"]:checked`);if(!x){fb(out,'請先選擇一個答案。',false);return}const ok=x.value===val;fb(out,ok?'答對了！'+msg:'再想一下。提示：'+msg,ok);if(ok&&name==='model')markDone('model')}
+function checkSelect(id,val,out,msg){const ok=$('#'+id).value===val;fb(out,ok?'答對了！'+msg:'再試一次。提示：'+msg,ok);if(ok&&id==='connector')markDone('sentences');if(ok&&id==='vocab')markDone('challenge')}
+const classifyItems=[['A student studies at home.','A'],['A teacher teaches face-to-face.','B'],['A laptop is used for an online lesson.','A'],['Students learn together in a classroom.','B']];
+$('#classify').innerHTML=classifyItems.map((x,i)=>`<div class="matchrow"><span>${x[0]}</span><select data-class="${i}"><option value="">選圖片</option><option value="A">Picture A</option><option value="B">Picture B</option></select></div>`).join('');
+function checkClassify(){const selects=$$('#classify select');const ok=selects.every((s,i)=>s.value===classifyItems[i][1]);fb('classifyFeedback',ok?'分類正確！你已能辨識兩種學習情境。':'有些線索放錯了。提示：home / laptop 對應 A；teacher / classroom 對應 B。',ok);if(ok)markDone('pictures')}
+function saveShort(id,label){const val=$('#'+id).value.trim();if(!val){$('#'+id+'Feedback').textContent='請先輸入內容。';return}const d=db();d.notes.push({label,text:val,time:new Date().toLocaleString()});save(d);$('#'+id+'Feedback').className='feedback good';$('#'+id+'Feedback').textContent='已儲存你的練習內容。'}
+const matchData=[['The two pictures show...','圖片描述'],['In contrast, ...','比較差異'],['Personally, I prefer...','表達立場'],['For example, ...','提出例子']];
+$('#matching').innerHTML=matchData.map((x,i)=>`<div class="matchrow"><span>${x[0]}</span><select data-match="${i}"><option value="">選擇功能</option>${['圖片描述','比較差異','表達立場','提出例子'].map(v=>`<option>${v}</option>`).join('')}</select></div>`).join('');
+function checkMatching(){const ok=$$('#matching select').every((s,i)=>s.value===matchData[i][1]);fb('matchingFeedback',ok?'配對成功！你已掌握句子在文章中的功能。':'再試一次：觀察句子的關鍵字，判斷它在段落中扮演的角色。',ok);if(ok)markDone('challenge')}
+let sortItems=['提出個人觀點','描述並比較兩張圖片','說明理由並提供例子','總結自己的選擇'];
+const correctSort=['描述並比較兩張圖片','提出個人觀點','說明理由並提供例子','總結自己的選擇'];
+function drawSort(){$('#sortlist').innerHTML=sortItems.map((s,i)=>`<div class="sortitem"><span>${i+1}. ${s}</span><span><button onclick="moveSort(${i},-1)" aria-label="上移">↑</button> <button onclick="moveSort(${i},1)" aria-label="下移">↓</button></span></div>`).join('')}
+window.moveSort=(i,d)=>{const j=i+d;if(j<0||j>=sortItems.length)return;[sortItems[i],sortItems[j]]=[sortItems[j],sortItems[i]];drawSort()};
+function checkSort(){const ok=sortItems.every((s,i)=>s===correctSort[i]);fb('sortFeedback',ok?'順序正確！文章先呈現圖片，再表達立場、發展理由，最後收束。':'順序還可以調整。先讓讀者知道題目中的兩種情境，再提出立場。',ok);if(ok)markDone('challenge')}
+drawSort();
+function buildOpinion(){const a=['claim','reason','example','result'].map(x=>$('#'+x).value.trim());if(a.some(x=>!x)){alert('請完成四個欄位，讓觀點更完整。');return}const out=a.join(' ');$('#opinionOutput').classList.remove('hidden');$('#opinionOutput').textContent=out;const d=db();d.notes.push({label:'觀點四步驟',text:out,time:new Date().toLocaleString()});save(d);markDone('opinion')}
+function updateWords(){$('#essayWords').textContent=words($('#essayDraft').value)}
+$('#essayDraft').addEventListener('input',updateWords);
+function makeDemo(text){const w=words(text),intro=/picture|illustrat|show|contrast/i.test(text),op=/prefer|believe|personally|think/i.test(text),ex=/for example|for instance|such as/i.test(text);const score=[Math.min(5,2+(intro?1:0)+(op?1:0)+(ex?1:0)),Math.min(5,2+(text.split(/\n\s*\n/).length>1?1:0)+(/however|conversely|therefore|moreover/i.test(text)?1:0)+(w>=120?1:0)),4,Math.min(5,3+(new Set((text.toLowerCase().match(/[a-z]{5,}/g)||[])).size>20?1:0))];return {score,total:score.reduce((a,b)=>a+b,0),words:w,feedback:[['文法與句構','請檢查時態、主詞動詞一致及句子是否過長。','建議將部分簡單句合併為 although / whereas 等複合句。'],['比較與連貫','確認每段都有清楚的功能，並使用適當轉折語。','可使用 Conversely、In contrast、Therefore 等連接語。'],['觀點發展','理由後面加入具體情境，避免只重複立場。','以 group discussion 或 immediate feedback 等例子支持觀點。']],upgrade:['I like classroom learning because I can talk to my classmates.','I favor face-to-face instruction because it provides valuable opportunities for peer interaction and immediate feedback.']}}
+function submitEssay(){const text=$('#essayDraft').value.trim();if(!text){alert('請先完成作文。');return}const rep=makeDemo(text);activeEssay={id:Date.now().toString(),student:$('#writerId').value.trim()||'未填代號',className:$('#writerClass').value.trim(),submittedAt:new Date().toLocaleString('zh-TW'),version:1,text,revision:'',...rep,mode:'DEMO'};const d=db();d.attempts.push(activeEssay);save(d);syncRecord(activeEssay);markDone('writing');go('examiner');renderExaminer()}
+function renderExaminer(){if(!activeEssay){const a=db().attempts;activeEssay=a.length?a[a.length-1]:null}if(!activeEssay){$('#examinerEmpty').classList.remove('hidden');$('#examinerReport').classList.add('hidden');return}$('#examinerEmpty').classList.add('hidden');$('#examinerReport').classList.remove('hidden');const r=activeEssay,names=['內容','組織','文法','字彙'];$('#examinerReport').innerHTML=`<div class="card"><div style="display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap"><h3>🍊 作文回饋報告</h3><span class="pill warn">示範批改資料｜非即時 AI</span></div><p class="muted">以下分數依簡化的示範邏輯產生，只用於測試操作流程，不代表正式學測評分。</p><div class="grid3"><div class="kpi"><span>模擬總分</span><strong>${r.total}/20</strong></div><div class="kpi"><span>作文字數</span><strong>${r.words}</strong></div><div class="kpi"><span>提交版本</span><strong>第 ${r.version} 版</strong></div></div><h3 style="margin-top:18px">四面向評量</h3>${names.map((n,i)=>`<div style="margin:12px 0"><strong>${n}｜${r.score[i]}/5</strong><div class="bar"><i style="width:${r.score[i]*20}%"></i></div><p class="muted">${['確認是否完整描述圖片並回應題目任務。','檢查段落安排與前後邏輯。','檢查句構、時態及文法準確度。','檢查用字是否精確且符合語境。'][i]}</p></div>`).join('')}<h3>逐句批改提示</h3>${r.feedback.map((f,i)=>`<div class="tile" style="margin:9px 0"><span class="pill">${f[0]}</span><p class="muted">${f[1]}</p><strong>${f[2]}</strong></div>`).join('')}<h3>進階句型改寫示範</h3><div class="tile"><p class="muted">基礎句：${r.upgrade[0]}</p><strong>${r.upgrade[1]}</strong></div><h3 style="margin-top:18px">我的第二版修改</h3><textarea id="revisionText" placeholder="根據回饋自行修改作文...">${r.revision||''}</textarea><div class="btnrow"><button class="btn primary" onclick="submitRevision()">提交第二版</button><button class="btn soft" onclick="document.getElementById('revisionText').value=${JSON.stringify(r.text)}">複製原文再修改</button></div></div>`}
+window.submitRevision=function(){const revised=$('#revisionText').value.trim();if(!revised){alert('請先輸入修改後的作文。');return}const rep=makeDemo(revised),next={...activeEssay,id:Date.now().toString(),submittedAt:new Date().toLocaleString('zh-TW'),version:2,revision:revised,text:revised,...rep,mode:'DEMO'};const d=db();d.attempts.push(next);save(d);activeEssay=next;syncRecord(next);renderExaminer();alert('第二版已記錄！教師可在數據後台查看。')}
+async function syncRecord(record){const url=localStorage.getItem(URLKEY);if(!url)return;try{await fetch(url,{method:'POST',mode:'no-cors',headers:{'Content-Type':'text/plain;charset=utf-8'},body:JSON.stringify({type:'essay',...record})})}catch(e){console.warn('Sheets sync failed',e)}}
+function refreshTeacher(){const d=db(),a=d.attempts;const unique=new Set(a.map(x=>x.className+'|'+x.student));const latest=[...new Map(a.map(x=>[x.className+'|'+x.student,x])).values()];const avg=latest.length?(latest.reduce((s,x)=>s+x.total,0)/latest.length).toFixed(1):'—';$('#teacherKpis').innerHTML=[['學生代號數',unique.size],['作文提交次數',a.length],['第二版提交',a.filter(x=>x.version===2).length],['平均示範分數',avg==='—'?avg:avg+'/20']].map(x=>`<div class="kpi"><span>${x[0]}</span><strong>${x[1]}</strong></div>`).join('');$('#lessonStats').innerHTML=lessonIds.slice(0,7).map((id,i)=>`<div style="margin:9px 0"><div style="display:flex;justify-content:space-between"><span>${['歷屆題型','雙圖觀察','句型訓練','範文拆解','互動挑戰','觀點發展','模擬寫作'][i]}</span><strong>${d.done.includes(id)?'已完成':'尚未完成'}</strong></div><div class="bar"><i style="width:${d.done.includes(id)?100:0}%"></i></div></div>`).join('');$('#teacherRecords').innerHTML=a.length?`<div style="overflow:auto"><table><thead><tr><th>提交時間</th><th>班級</th><th>學生代號</th><th>版本</th><th>字數</th><th>示範分數</th></tr></thead><tbody>${a.slice().reverse().map(x=>`<tr><td>${x.submittedAt}</td><td>${x.className||'—'}</td><td>${x.student}</td><td>${x.version}</td><td>${x.words}</td><td>${x.total}/20</td></tr>`).join('')}</tbody></table></div>`:'<p class="muted">目前尚無作文提交紀錄。</p>'}
+function exportData(){const a=db().attempts;if(!a.length){alert('目前沒有作文紀錄可匯出。');return}const rows=[['時間','班級','學生代號','版本','字數','總分','內容','組織','文法','字彙','作文','修改稿'],...a.map(x=>[x.submittedAt,x.className,x.student,x.version,x.words,x.total,...x.score,x.text,x.revision])];const csv='\ufeff'+rows.map(r=>r.map(v=>'"'+String(v??'').replace(/"/g,'""')+'"').join(',')).join('\r\n');const blob=new Blob([csv],{type:'text/csv;charset=utf-8'}),url=URL.createObjectURL(blob),el=document.createElement('a');el.href=url;el.download='melody_essay_class_data.csv';el.click();URL.revokeObjectURL(url)}
+function saveSheetUrl(){localStorage.setItem(URLKEY,$('#sheetUrl').value.trim());$('#sheetStatus').textContent='已儲存網址。請按「測試連線」確認設定。'}
+async function testSheet(){const u=$('#sheetUrl').value.trim();if(!u){$('#sheetStatus').textContent='請先輸入 Apps Script Web App URL。';return}try{const r=await fetch(u),j=await r.json();$('#sheetStatus').textContent=j.ok?'連線成功：'+j.message:'連線回應：'+JSON.stringify(j)}catch(e){$('#sheetStatus').textContent='無法確認連線，請檢查網址與部署權限。'}}
+const saved=localStorage.getItem(URLKEY);if(saved)$('#sheetUrl').value=saved;
+updateProgress();refreshTeacher();
+</script>
+</body></html>
